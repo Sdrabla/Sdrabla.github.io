@@ -96,4 +96,52 @@
         gap: 20px;
         padding: 30px 15px;
     }
+
+    .header {
+        height: auto;
+        padding: 12px 0;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+    }
+
+    nav ul li {
+        margin: 0;
+    }
+
+    nav ul li a,
+    nav a {
+        font-size: 18px;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .project-info p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .main-content > h1,
+    .project-info h1 {
+        font-size: clamp(1.7rem, 5vw, 2.5rem);
+    }
+}
+
+@media (max-width: 480px) {
+    .project-images {
+        padding: 20px 10px;
+    }
+
+    .enlarge-text {
+        font-size: 11px;
+    }
+
+    .project-info p {
+        font-size: 13px;
+    }
 }
