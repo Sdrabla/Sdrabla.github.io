@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="public/style.css" />
+    <link rel="stylesheet" href="public/footer.css" />
     <link rel="stylesheet" href="/path/to/flickity.css" media="screen">
     <html />
   </head>
@@ -16,17 +17,17 @@
     <div class="header">
         <nav>
             <ul>
-                <li><a href="#" onclick="scrollToSection('title')">Home</a></li>
-                <li><a href="#" onclick="scrollToSection('about')">About</a></li>
-                <li><a href="#" onclick="scrollToSection('projects')">Projects</a></li>
-                <li><a href="#" onclick="scrollToSection('contact')">Contact</a></li>
+                <li><a href="#title">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </div>
     <!-- Background Images -->
         <img src="public/images/Red_square.png" alt="Red Square" id="red-square">
     <!-- title -->
-    <div class="title">
+    <div class="title" id="title">
         <div id="title-text">
             <h1>Hi, I'm Sookie</span></h1>
         </div>
@@ -96,10 +97,10 @@
                             </div>
                         </a>
 
-                        <a>
-                            <img class="project-card" src="public\images\Project-Card\Coming-Soon.png" alt="Coming Soon">
+                        <a href="luma.html">
+                            <img class="project-card" src="public/images/Project-Card/luma.png" alt="Luma brand and email marketing campaign">
                             <div class="project-info">
-                                <h3>Coming Soon</h3>
+                                <h3>Luma</h3>
                             </div>
                         </a>
             </section>
@@ -107,22 +108,31 @@
 
 
         <!-- contact -->
-        <footer id="contact">
-            <div class="container">
-                <h1 class="sub-title">Contact Me</h1>
-                <div class="row">
-                    <div class="contact-left">
-                        <p>Email: <a href="mailto:sookiedrabla1@gmail.com">sookiedrabla1@gmail.com</a></p>
-                        <p>LinkedIn: <a href="https://www.linkedin.com/in/sookiedrabla/">https://www.linkedin.com/in/sookiedrabla/</a></p>
-                    </div>
-                    <div class="contact-right"></div>
+        <section id="contact" aria-labelledby="contact-title">
+            <div class="contact-container">
+                <div class="contact-intro">
+                    <p class="contact-eyebrow">Have a project in mind?</p>
+                    <h1 id="contact-title">Let’s make something meaningful.</h1>
+                    <p class="contact-description">For project inquiries, collaborations, or just to say hello, I’d love to hear from you.</p>
+                </div>
+                <div class="contact-links" aria-label="Contact links">
+                    <a class="contact-card" href="mailto:sookiedrabla1@gmail.com">
+                        <span class="contact-card-label">Email</span>
+                        <span class="contact-card-detail">sookiedrabla1@gmail.com</span>
+                        <span class="contact-card-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="contact-card" href="https://www.linkedin.com/in/sookiedrabla/" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-card-label">LinkedIn</span>
+                        <span class="contact-card-detail">Connect with me</span>
+                        <span class="contact-card-arrow" aria-hidden="true">↗</span>
+                    </a>
                 </div>
             </div>
-                 <div style="text-align: center; padding: 20px; color: #ffffff;">
-        © 2026 Sookie
+        </section>
     </div>
-        </footer>
-    </div>
+    <footer class="site-footer site-footer--home">
+        <p>© 2026 Sookie</p>
+    </footer>
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
     <script>
         var typed = new Typed(".typed-text", {
