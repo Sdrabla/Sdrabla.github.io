@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Explore Ranked, a personal media-ranking app for anime, manga, webtoons, and more.">
+    <title>Ranked | Sookie's Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -19,30 +20,50 @@
             </ul>
         </nav>
     </div>
-    <div class="main-content">
+    <main class="main-content">
         <div class="project-info">
             <h1>Project Ranked</h1>
-            <p>I built a web app that allows users to rank their favorite anime, manga, and TV shows. The idea came from my own frustration with existing platforms, while many offer similar functionality, I found them difficult to navigate, cluttered with ads, and visually unappealing. I wanted something simple, clean, and user-friendly. Using HTML, CSS, and JavaScript, I created a minimalist, ad-free interface that makes organizing and sharing personal rankings easy and enjoyable.</p>
-    </div>
-        <h1>Try it out! <a href="https://sdrabla.github.io/ranked-list-app/" target="_blank">here</a></h1>
-
-    <div class="project-images">
-        <div class="image-container">
-            <img src="public/images/Project-Photos/Ranked/Add-Item.png" class="project-image" alt="Add Item">
-            <p class="enlarge-text">Click to enlarge</p>
+            <p>Ranked is a personal ranking app for anime, manga, webtoons, and more. The redesigned experience makes it easy to build a collection and score each title across art, story, characters, and enjoyment. Art and story each count for 30% of the weighted score; characters and enjoyment each count for 20%. Search titles, tags, or reviews, filter by tag or score, and add an optional review.</p>
         </div>
-        <div class="image-container">
-            <img src="public/images/Project-Photos/Ranked/Info.png" class="project-image" alt="Info">
-            <p class="enlarge-text">Click to enlarge</p>
-        </div>
-        <div class="image-container">
-            <img src="public/images/Project-Photos/Ranked/Main-Dash.png" class="project-image" alt="Main Dashboard">
-            <p class="enlarge-text">Click to enlarge</p>
-        </div>
-    </div>
+        <p class="project-follow-link">
+            Explore the <a href="https://sdrabla.github.io/ranked-list-app/" target="_blank" rel="noopener noreferrer">Ranked app</a>.
+        </p>
 
+        <section class="project-showcase" aria-labelledby="current-version-title">
+            <h2 id="current-version-title">Current experience</h2>
+            <p class="project-showcase-description">A streamlined collection view and a guided form for rating and reviewing titles.</p>
+            <div class="project-images">
+                <figure class="image-container">
+                    <img src="public/images/Project-Photos/Ranked/Current-Version/Collection.png" class="project-image" alt="The redesigned Ranked collection with three sample titles ordered by weighted score, plus search and tag filters">
+                    <figcaption class="image-caption">Sample ranked collection <span class="enlarge-text">Click to enlarge</span></figcaption>
+                </figure>
+                <figure class="image-container">
+                    <img src="public/images/Project-Photos/Ranked/Current-Version/Add-Title.png" class="project-image" alt="The redesigned form for adding a title with art, story, character, and enjoyment scores, tags, and a review">
+                    <figcaption class="image-caption">Add and rate a title <span class="enlarge-text">Click to enlarge</span></figcaption>
+                </figure>
+            </div>
+        </section>
 
-    <!-- Lightbox Modal -->
+        <section class="project-showcase project-showcase--archive" aria-labelledby="earlier-version-title">
+            <h2 id="earlier-version-title">Earlier version</h2>
+            <p class="project-showcase-description">The original interface, kept here to show how the project has evolved.</p>
+            <div class="project-images">
+                <figure class="image-container">
+                    <img src="public/images/Project-Photos/Ranked/Add-Item.png" class="project-image" alt="The original Ranked add-item form">
+                    <figcaption class="image-caption">Original add-item form <span class="enlarge-text">Click to enlarge</span></figcaption>
+                </figure>
+                <figure class="image-container">
+                    <img src="public/images/Project-Photos/Ranked/Info.png" class="project-image" alt="The original Ranked title details dialog">
+                    <figcaption class="image-caption">Original title details <span class="enlarge-text">Click to enlarge</span></figcaption>
+                </figure>
+                <figure class="image-container">
+                    <img src="public/images/Project-Photos/Ranked/Main-Dash.png" class="project-image" alt="The original Ranked dashboard with sample titles and rankings">
+                    <figcaption class="image-caption">Original ranked list <span class="enlarge-text">Click to enlarge</span></figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
     <div class="lightbox-modal" id="lightboxModal">
         <img class="lightbox-content" id="lightboxImage" alt="Enlarged project image">
     </div>
