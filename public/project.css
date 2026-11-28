@@ -107,6 +107,135 @@ html {
     color: #3e4c7d;
   }
 
+  .winc-social-section {
+    width: 100%;
+    max-width: 1120px;
+    margin: 48px auto 16px;
+  }
+
+  .winc-social-intro {
+    text-align: center;
+  }
+
+  .winc-eyebrow,
+  .winc-post-platform {
+    color: #3e4c7d;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .winc-social-intro h2 {
+    font-size: clamp(1.6rem, 3vw, 2rem);
+  }
+
+  .winc-social-intro > p:last-child {
+    max-width: 680px;
+    margin: 8px auto 0;
+    line-height: 1.7;
+  }
+
+  .winc-post-group {
+    margin-top: 32px;
+  }
+
+  .winc-post-group h3 {
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+
+  .winc-post-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .winc-post-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 230px;
+    padding: 20px;
+    border: 1px solid rgba(31, 18, 10, 0.12);
+    border-top: 4px solid #5785b2;
+    border-radius: 12px;
+    background: #fffaf3;
+    box-shadow: 0 4px 12px rgba(31, 18, 10, 0.06);
+    color: #1f120a;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .winc-post-card--reel {
+    border-top-color: #b1c397;
+  }
+
+  .winc-post-card--tiktok {
+    border-top-color: #1f120a;
+  }
+
+  .winc-post-preview {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    background-color: #f0ede7;
+    object-fit: contain;
+  }
+
+  .winc-post-card:hover,
+  .winc-post-card:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(31, 18, 10, 0.12);
+  }
+
+  .winc-post-card:focus-visible {
+    outline: 3px solid #3e4c7d;
+    outline-offset: 3px;
+  }
+
+  .winc-post-card h4 {
+    margin-top: 12px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+
+  .winc-post-card p {
+    margin-top: 8px;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .winc-post-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 16px;
+    color: #3e4c7d;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .project-showcase {
+    margin-top: 48px;
+  }
+
+  .project-showcase h2 {
+    text-align: center;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+
+  .project-showcase-description {
+    max-width: 760px;
+    margin: 8px auto 0;
+    text-align: center;
+    line-height: 1.7;
+  }
+
   @media (max-width: 768px) {
     .header {
       height: auto;
@@ -148,6 +277,14 @@ html {
     .main-content > h1 {
       font-size: clamp(1.7rem, 5vw, 2.5rem);
     }
+
+    .winc-post-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .winc-social-section {
+      margin-top: 36px;
+    }
   }
   
   @media (max-width: 480px) {
@@ -156,6 +293,19 @@ html {
     }
   
     .project-info p {
+      font-size: 13px;
+    }
+
+    .winc-post-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .winc-post-card {
+      min-height: 0;
+      padding: 18px;
+    }
+
+    .project-showcase-description {
       font-size: 13px;
     }
   }
